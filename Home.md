@@ -1,0 +1,1 @@
+This is the home page for the NET-150 Tech Journal.
