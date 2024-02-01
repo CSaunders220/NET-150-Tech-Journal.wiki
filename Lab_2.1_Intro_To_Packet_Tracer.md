@@ -1,0 +1,5 @@
+This lab introduced me to Cisco Packet Tracer which is a software used to model network topologies and simulate traffic.
+
+Packet tracer has a few features but the one that we used in the lab were deploying network devices, workstations, and cabling. To do these you would use the bar at the bottom of the software beneath the display window, choose your device or cable that you wish to deploy, and then simply drag it into the simulation window. In the case of cabling you must click on the two devices that you wish to connect instead of just dragging it into frame (must be an appropriate cable for the task that you are deploying it to do).
+
+once the network simulation was set we used the virtual computers to ping an IP that we designated on the virtual simulated network. To do this we used the command line interface in packet tracer which can be accessed by using the tabs that appear when you select a workstation in the model. Once in you would use the command prompt just like you would a physical computer's. 
