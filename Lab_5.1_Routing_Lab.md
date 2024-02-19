@@ -1,0 +1,7 @@
+This lab covered a few new things that I have not yet used until now in packet tracer but the main new tool that we used was a packet sniffer. The packet sniffer in packet tracer was used to intercept the ICMP packets from one node to another node and was placed between the switch (or hub) and the router that the computers were all connected to. This device then captured the packets and displayed them in the GUI for the sniffer. Setting up the sniffer was easy as I just found it in the end devices folder, wired it via ethernet to both the switch output and the router input, and verified that the packets will still transfer to the node on the other end of the router and then I was all set up to sniff the packets. The most tedious thing in this lab though was assigning IP addresses and default gateways to all of the nodes and the router. For my own reference, below are the steps to setting up IP addresses and default gateways:
+
+1. Go into each node (computer, laptop, server, etc) and set it up with a valid IP address and make sure that all of the subnet masks are the same
+
+2. Assuming that each network has its own switch, attach the switches to the router and take not of which network address is on which port. 
+
+3. Go into the router config tab and for each ethernet port on the router, assign a default gateway address that matches the network addresses of each of the ports. I find it easy to remember if I simple use the network address .1 for the default gateway.
